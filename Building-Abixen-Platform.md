@@ -17,7 +17,7 @@ If you wish to just run the project, without a development, please follow the be
 
 There are two ways to build the project. The first one is with docker images, because Abixen Platform has been dockerized. However in order to build with docker images you must have installed and running docker's daemon.
 If you meet the above conditions, it's time to run your terminal and go to the section **Build the project with docker images**.
-The second one option is building without docker. If you wish to build without docker, go to the section **Build the project without docker images**.
+The second one is building without docker. If you wish to build without docker, go to the section **Build the project without docker images**.
 
 ###Build the project with docker images
 In a terminal go to the project directory and execute:
