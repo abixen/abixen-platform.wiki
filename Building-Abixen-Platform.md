@@ -13,6 +13,8 @@ _Make sure that your **Redis** is in version **3.0** or above. If not you may ha
 ***
 _Make sure that your **Maven** is in version **3.1.0** or above. If not you may have problems with building particular microservices._
 ***
+_Make sure that you have **GIT added to the path** in your operating system. If not you may have problems with downloading bower dependencies in Web Client and Modules microservices._
+***
 
 ##Build the project
 At the first clone the project from GitHub. 
