@@ -6,9 +6,9 @@
     On Windows you should have in the path two variables "<You path to git folder>\Git\cmd" (is default) and "<You path to git folder>\Git\bin" (it isn't default).
     Add the not default variable and it should work. Please remember if you are changing the path when your IDE is running then you need to restart IDE.*
     
-* Abixen Platform Gateway can't save data in the redis.
+* Abixen Platform Gateway can't save data in Redis.
 
-    *Please run the redis server with the administrator right.*
+    *Please run the Redis server with the administrator privileges.*
     
 * I did some many good works on the front-end side in the abixen-platform-web-client and I lost it.
 
