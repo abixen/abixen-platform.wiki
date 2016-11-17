@@ -1,0 +1,97 @@
+#Setup development IDE
+For development work can start above microservices in the development environment,
+following below steps.
+
+##Build the project
+At the first open the project in IntelliJ IDEA. Then, click the right mouse button on the install option and select Run maven build: 
+
+![IDEA install](documentation/idea_install.png)
+
+Maven should download all required dependencies, both java libraries and using Maven Frontend Plugin trigger the bower ones downloading process.
+
+##Run particular microservices
+
+###Run Eureka
+
+![IDEA eureka run](documentation/idea_eureka_run.png)
+
+In a browser go to address http://localhost:8761 and if you can see the Eureka's page, go to the next step. 
+###Run Configuration Server
+Go to the abixen-platform-core.yml in the abixen-platform-configuration microservice.
+Set a correct absolute path of the imageLibraryDirectory property. In the future this config will be improvement.
+In example like this:
+
+```
+imageLibraryDirectory: /Users/MariuszKumor/workspace/projects/github/abixen-platform/data/image-library/
+```
+
+Similarly as Eureka, start Abixen Platform Configuration microservice.
+Refresh the Eureka's page and check if the ABIXEN-PLATFORM-CONFIGURATION has been registered. 
+(the section Instances currently registered with Eureka)
+If yes, go to the next step.
+###Run Hystrix Dashboard
+This microservice is not required and may be omitted, 
+taking into account the Hystrix Dashboard allows to monitor a network traffic between microservices.
+
+Similarly as Eureka, start Abixen Platform Hystrix Dashboard microservice.
+Refresh the Eureka's page and check if the ABIXEN-PLATFORM-HYSTRIX-DASHBOARD has been registered.
+If yes, go to the next step.
+###Run Gateway
+
+Gateway requires Redis installed and running. On the below URL address there is a sample how to install Redis on Mac OS X
+http://jasdeep.ca/2012/05/installing-redis-on-mac-os-x
+And here there is a source of Redis for Windows 
+https://github.com/MSOpenTech/redis/releases
+
+Click the right mouse button on the spring-boot:run option and select create abixen-platform-gateway one: 
+
+![IDEA gateway create](documentation/idea_gateway_create.png)
+
+In the opened window put VM option -Dspring.profiles.active=dev
+
+![IDEA gateway config](documentation/idea_gateway_config.png)
+
+Save changes, and run:
+
+![IDEA gateway run](documentation/idea_gateway_run.png)
+
+Refresh the Eureka's page and check if the ABIXEN-PLATFORM-GATEWAY has been registered.
+If yes, go to the next step.
+
+###Run Modules
+
+Go to similar steps as Abixen Platorm Gateway. 
+Set JVM variables -Dspring.profiles.active=dev -DcreateDbSchema=true
+
+Refresh the Eureka's page and check if the ABIXEN-PLATFORM-MODULES has been registered.
+If yes, go to the next step.
+
+###Run Core
+ 
+Go to similar steps as Abixen Platorm Gateway. 
+Set JVM variables -Dspring.profiles.active=dev -DcreateDbSchema=true
+
+Refresh the Eureka's page and check if the ABIXEN-PLATFORM-CORE has been registered.
+If yes, go to the next step.
+###Run Web Client
+
+Go to similar steps as Abixen Platorm Gateway. 
+Set JVM variables -Dspring.profiles.active=dev
+
+Refresh the Eureka's page and check if the ABIXEN-PLATFORM-WEB-CLIENT has been registered.
+If yes, in a browser go to the address http://localhost:8080 and sign in to the platform.
+There are three initial users:
+
+* username *admin* and password *password*
+* username *user* and password *password*
+* username *editor* and password *password*
+
+#Dealing with static resources
+The are static resources in the Web Client and the Modules microservices.
+A developer have to modify files in the web directory. 
+Once some changes has been done,
+running the grunt task from the Maven Frontend Plugin, resources are processing and putting into static directory.
+Don't modify a content of the static directory - it is overwritten every time, once the grunt task is performed.
+Refresh a browser after the grunt task is finished.
+
+![IDEA gateway create](documentation/idea_grunt_run.png)
