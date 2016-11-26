@@ -64,40 +64,43 @@ http://jasdeep.ca/2012/05/installing-redis-on-mac-os-x
 And here there is a source of Redis for Windows 
 https://github.com/MSOpenTech/redis/releases
 
-Click the right mouse button on the spring-boot:run option and select create abixen-platform-gateway one: 
+![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-gateway-step-1.png)
 
-![IDEA gateway create](documentation/idea_gateway_create.png)
+![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-gateway-step-2.png)
 
-In the opened window put VM option -Dspring.profiles.active=dev
-
-![IDEA gateway config](documentation/idea_gateway_config.png)
-
-Save changes, and run:
-
-![IDEA gateway run](documentation/idea_gateway_run.png)
+![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-gateway-step-3.png)
 
 Refresh the Eureka's page and check if the ABIXEN-PLATFORM-GATEWAY has been registered.
 If yes, go to the next step.
 
 ###Run Modules
 
-Go to similar steps as Abixen Platorm Gateway. 
-Set JVM variables -Dspring.profiles.active=dev -DcreateDbSchema=true
+![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-modules-step-1.png)
+
+![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-modules-step-2.png)
+
+![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-modules-step-3.png)
 
 Refresh the Eureka's page and check if the ABIXEN-PLATFORM-MODULES has been registered.
 If yes, go to the next step.
 
 ###Run Core
  
-Go to similar steps as Abixen Platorm Gateway. 
-Set JVM variables -Dspring.profiles.active=dev -DcreateDbSchema=true
+![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-core-step-1.png)
+
+![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-core-step-2.png)
+
+![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-core-step-3.png)
 
 Refresh the Eureka's page and check if the ABIXEN-PLATFORM-CORE has been registered.
 If yes, go to the next step.
 ###Run Web Client
 
-Go to similar steps as Abixen Platorm Gateway. 
-Set JVM variables -Dspring.profiles.active=dev
+![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-web-client-step-1.png)
+
+![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-web-client-step-2.png)
+
+![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-web-client-step-3.png)
 
 Refresh the Eureka's page and check if the ABIXEN-PLATFORM-WEB-CLIENT has been registered.
 If yes, in a browser go to the address http://localhost:8080 and sign in to the platform.
