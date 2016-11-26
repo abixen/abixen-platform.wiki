@@ -34,7 +34,7 @@ Maven should download all required dependencies, both java libraries and using M
 
 ###Run Eureka
 
-![IDEA eureka run](documentation/idea_eureka_run.png)
+![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-eureka.png)
 
 In a browser go to address http://localhost:8761 and if you can see the Eureka's page, go to the next step. 
 ###Run Configuration Server
