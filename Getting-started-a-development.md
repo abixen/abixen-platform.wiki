@@ -38,15 +38,10 @@ Maven should download all required dependencies, both java libraries and using M
 
 In a browser go to address http://localhost:8761 and if you can see the Eureka's page, go to the next step. 
 ###Run Configuration Server
-Go to the abixen-platform-core.yml in the abixen-platform-configuration microservice.
-Set a correct absolute path of the imageLibraryDirectory property. In the future this config will be improvement.
-In example like this:
-
-```
-imageLibraryDirectory: /Users/MariuszKumor/workspace/projects/github/abixen-platform/data/image-library/
-```
-
 Similarly as Eureka, start Abixen Platform Configuration microservice.
+
+![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-configuration.png)
+
 Refresh the Eureka's page and check if the ABIXEN-PLATFORM-CONFIGURATION has been registered. 
 (the section Instances currently registered with Eureka)
 If yes, go to the next step.
@@ -54,7 +49,12 @@ If yes, go to the next step.
 This microservice is not required and may be omitted, 
 taking into account the Hystrix Dashboard allows to monitor a network traffic between microservices.
 
-Similarly as Eureka, start Abixen Platform Hystrix Dashboard microservice.
+![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-hystrix-dashboard-step-1.png)
+
+![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-hystrix-dashboard-step-2.png)
+
+![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-hystrix-dashboard-step-3.png)
+
 Refresh the Eureka's page and check if the ABIXEN-PLATFORM-HYSTRIX-DASHBOARD has been registered.
 If yes, go to the next step.
 ###Run Gateway
