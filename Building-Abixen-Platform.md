@@ -33,7 +33,7 @@ In a terminal go to the project directory and execute:
 ```
 mvn install
 ```
-Maven should download all required dependencies, both java libraries and using Maven Frontend Plugin trigger the bower ones downloading process.
+Maven should download all required dependencies, both java libraries and using Maven Frontend Plugin will trigger the bower ones downloading process.
 
 ###Build the project without docker images
 In a terminal go to the project directory and execute:
