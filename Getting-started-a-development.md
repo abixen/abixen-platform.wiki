@@ -11,16 +11,24 @@ InteliJ IDEA by default uses Maven in version 3.0.5. The Abixen Platform project
 
 ![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-maven-config-step-1.png)  
 
-Go to Maven section and indicate location to Maven's directory on your system.
+Go to the Maven section and indicate location to Maven's directory on your system.
 
 ![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-maven-config-step-2.png)  
 
 ###Install
-Then, click the right mouse button on the install option and select Run maven build: 
+In the Lifecycle section click on position of creation a new configuration like in the below screenshot:
 
-![IDEA install](documentation/idea_install.png)
+![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-install-step-1.png)  
 
-Maven should download all required dependencies, both java libraries and using Maven Frontend Plugin trigger the bower ones downloading process.
+There are two ways to build the project. The first one is with docker images, because Abixen Platform has been dockerized. However in order to build with docker images you must have installed and running docker's daemon. If you don't have Docker or don't want to build its images, add a flat -DskipDocker in the command line field, like in the below screenshot:
+
+![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-install-step-2.png)  
+
+Click Apply and OK. Now click run button showed in the below screenshot:
+
+![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-install-step-3.png)  
+
+Maven should download all required dependencies, both java libraries and using Maven Frontend Plugin triggering the bower ones downloading process.
 
 ##Run particular microservices
 
