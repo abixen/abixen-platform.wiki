@@ -1,9 +1,18 @@
 #Setup development IDE
-For development work can start above microservices in the development environment,
-following below steps.
+This tutorial aims at showing you, how to setup a development IDE in order to start development process.
+For development work may start all microservices in the development environment,
+following below steps. Since we uses InteliJ IDEA, the all instructions are prepared using this software. However you can do it similarly in other IDE, i. e. Netbeans and Eclipse. 
 
 ##Build the project
-At the first open the project in IntelliJ IDEA. Then, click the right mouse button on the install option and select Run maven build: 
+At the first open the project in IntelliJ IDEA. 
+
+###Set Maven version
+InteliJ IDEA by default uses Maven in version 3.0.5. The Abixen Platform project requires version 3.1.0 or newest. Let's configure the Maven version in InteliJ IDEA. Open preferences window:
+![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-maven-config-step-1.png)  
+Go to Maven section and indicate location to Maven's directory on your system.
+![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-maven-config-step-2.png)  
+###Install
+Then, click the right mouse button on the install option and select Run maven build: 
 
 ![IDEA install](documentation/idea_install.png)
 
