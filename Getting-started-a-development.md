@@ -8,9 +8,13 @@ At the first open the project in IntelliJ IDEA.
 
 ###Set Maven version
 InteliJ IDEA by default uses Maven in version 3.0.5. The Abixen Platform project requires version 3.1.0 or newest. Let's configure the Maven version in InteliJ IDEA. Open preferences window:
+
 ![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-maven-config-step-1.png)  
+
 Go to Maven section and indicate location to Maven's directory on your system.
+
 ![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-maven-config-step-2.png)  
+
 ###Install
 Then, click the right mouse button on the install option and select Run maven build: 
 
