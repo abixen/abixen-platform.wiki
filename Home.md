@@ -1,4 +1,4 @@
-Welcome to the Abixen Platform wiki!
+#Welcome to the wiki page of the Abixen Platform!
 
 ### [Architecture overview](https://github.com/abixen/abixen-platform/wiki/Architecture-overview)
 ### [Building Abixen Platform](https://github.com/abixen/abixen-platform/wiki/Building-Abixen-Platform)
