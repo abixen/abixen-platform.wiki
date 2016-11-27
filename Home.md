@@ -1,5 +1,6 @@
 ##Welcome to the wiki page of the Abixen Platform!
 
+### [Technology stack](https://github.com/abixen/abixen-platform/wiki/Technology-stack)
 ### [Architecture overview](https://github.com/abixen/abixen-platform/wiki/Architecture-overview)
 ### [Building Abixen Platform](https://github.com/abixen/abixen-platform/wiki/Building-Abixen-Platform)
 ### [Running Abixen Platform](https://github.com/abixen/abixen-platform/wiki/Running-Abixen-Platform)
