@@ -91,10 +91,16 @@ Refresh the Eureka's page and check if the ABIXEN-PLATFORM-GATEWAY has been regi
 If yes, go to the next step.
 
 ###Run Modules
+In order to run Modules, click a right mouse button on the option selected in the below screenshot (**spring-boot:run**).
+From the context menu click option **Create 'abixen-platform-modules'**.
 
 ![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-modules-step-1.png)
 
+In the opened window set parameters presented in the below screenshot:
+
 ![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-modules-step-2.png)
+
+Next, from the dropdown showed in the below screenshot select **abixen-platform-modules [spring-boot:run]** and click the **Run** button.
 
 ![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-modules-step-3.png)
 
@@ -102,10 +108,16 @@ Refresh the Eureka's page and check if the ABIXEN-PLATFORM-MODULES has been regi
 If yes, go to the next step.
 
 ###Run Core
- 
+In order to run Core, click a right mouse button on the option selected in the below screenshot (**spring-boot:run**).
+From the context menu click option **Create 'abixen-platform-core'**.
+
 ![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-core-step-1.png)
 
+In the opened window set parameters presented in the below screenshot:
+
 ![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-core-step-2.png)
+
+Next, from the dropdown showed in the below screenshot select **abixen-platform-core [spring-boot:run]** and click the **Run** button.
 
 ![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-core-step-3.png)
 
