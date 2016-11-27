@@ -79,11 +79,12 @@ From the context menu click option **Create 'abixen-platform-gateway'**.
 
 ![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-gateway-step-1.png)
 
-Next, from the dropdown showed in the below screenshot select **abixen-platform-gateway [spring-boot:run]** and click the **Run** button.
+In the opened window set parameters presented in the below screenshot:
 
 ![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-gateway-step-2.png)
 
-Next, from the dropdown showed in the below screenshot select **abixen-platform-hystrix-dashboard [spring-boot:run]** and click the **Run** button.
+Next, from the dropdown showed in the below screenshot select **abixen-platform-gateway [spring-boot:run]** and click the **Run** button.
+
 ![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-gateway-step-3.png)
 
 Refresh the Eureka's page and check if the ABIXEN-PLATFORM-GATEWAY has been registered.
