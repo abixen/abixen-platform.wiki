@@ -124,10 +124,16 @@ Next, from the dropdown showed in the below screenshot select **abixen-platform-
 Refresh the Eureka's page and check if the ABIXEN-PLATFORM-CORE has been registered.
 If yes, go to the next step.
 ###Run Web Client
+In order to run Web Client, click a right mouse button on the option selected in the below screenshot (**spring-boot:run**).
+From the context menu click option **Create 'abixen-platform-web-client'**.
 
 ![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-web-client-step-1.png)
 
+In the opened window set parameters presented in the below screenshot:
+
 ![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-web-client-step-2.png)
+
+Next, from the dropdown showed in the below screenshot select **abixen-platform-web-client [spring-boot:run]** and click the **Run** button.
 
 ![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-web-client-step-3.png)
 
@@ -147,4 +153,4 @@ running the grunt task from the Maven Frontend Plugin, resources are processing 
 Don't modify a content of the static directory - it is overwritten every time, once the grunt task is performed.
 Refresh a browser after the grunt task is finished.
 
-![IDEA gateway create](documentation/idea_grunt_run.png)
+To be continued.
