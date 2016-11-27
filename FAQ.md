@@ -1,5 +1,3 @@
-#FAQ
-
 * I'm getting "[ERROR] bower angular-svg-round-progressbar#0.3.8 ENOGIT git is not installed or not in the PATH when try start abixen-platform-modules". Why?
 
     *You are getting this error, because you don't have installed git or your configuration of path (on Windows) is default.
