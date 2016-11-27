@@ -34,7 +34,7 @@ Maven should download all required dependencies, both java libraries and using M
 
 ###Run Eureka
 
-Click a right mouse button on the option selected in the below screenshot:
+Click a right mouse button on the option selected in the below screenshot (**spring-boot:run**):
 
 ![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-eureka.png)
 
@@ -42,7 +42,7 @@ From the context menu click option **Run 'abixen-platform-eureka'**.
 In a browser go to address http://localhost:8761 and if you can see the Eureka's page, go to the next step. 
 ###Run Configuration Server
 Similarly as Eureka, start Abixen Platform Configuration microservice.
-Click a right mouse button on the option selected in the below screenshot:
+Click a right mouse button on the option selected in the below screenshot (**spring-boot:run**):
 
 ![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-configuration.png)
 
@@ -52,11 +52,16 @@ Refresh the Eureka's page and check if the ABIXEN-PLATFORM-CONFIGURATION has bee
 If yes, go to the next step.
 ###Run Hystrix Dashboard
 This microservice is not required and may be omitted, 
-taking into account the Hystrix Dashboard allows to monitor a network traffic between microservices.
+taking into account the Hystrix Dashboard allows to monitor a network traffic between microservices. In order to run Hystrix Dashboard, click a right mouse button on the option selected in the below screenshot (**spring-boot:run**). Here is a difference compared to running previous microservices.
+From the context menu click option **Create 'abixen-platform-hystrix-dashboard'**.
 
 ![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-hystrix-dashboard-step-1.png)
 
+In the opened window set parameters presented in the below screenshot:
+
 ![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-hystrix-dashboard-step-2.png)
+
+Next, from the dropdown showed in the below screenshot select **abixen-platform-hystrix-dashboard [spring-boot:run]** and click the **Run** button.
 
 ![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-hystrix-dashboard-step-3.png)
 
