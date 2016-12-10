@@ -20,7 +20,7 @@ In the Lifecycle section click on position of creation a new configuration like 
 
 ![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-install-step-1.png)  
 
-There are two ways to build the project. The first one is with docker images, because Abixen Platform has been dockerized. However in order to build with docker images you must have installed and running docker's daemon. If you don't have Docker or don't want to build its images, add a flat -DskipDocker in the command line field, like in the below screenshot:
+There are two ways to build the project. The first one is with docker images, because Abixen Platform has been dockerized. However in order to build with docker images you must have installed and running docker's daemon. If you don't have Docker or don't want to build its images, add a parameter -DskipDocker in the command line field, like in the below screenshot:
 
 ![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-install-step-2.png)  
 
