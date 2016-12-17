@@ -141,9 +141,9 @@ Refresh the Eureka's page and check if the ABIXEN-PLATFORM-WEB-CLIENT has been r
 If yes, in a browser go to the address http://localhost:8080 and sign in to the platform.
 There are three initial users:
 
-* username *joe.brown@abixen.com* and password *password* - this is admin type of role
-* username *leo.newman@abixen.com* and password *password* - this is user type of role
-* username *richard.smith@abixen.com* and password *password* - this is editor type of role
+* username **joe.brown@abixen.com** and password **password** - this is admin type of role
+* username **leo.newman@abixen.com** and password **password** - this is user type of role
+* username **richard.smith@abixen.com** and password **password** - this is editor type of role
 
 #Dealing with static resources
 The are static resources in the Web Client and the Modules microservices.
@@ -155,15 +155,15 @@ Refresh a browser after the gulp task is finished.
 
 ##Setup a gulp dev task for the Web Client microservice.
 
-Click a right mouse button on the *gulpfile.js* and select *Show Gulp Tasks* from a context menu.
+Click a right mouse button on the **gulpfile.js** and select **Show Gulp Tasks** from a context menu.
 
 ![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-gulp-step-1.png)
 
-Then configure your *Node interpreter* and *Gulp package* paths. Click the *OK* button.
+Then configure your **Node interpreter** and **Gulp package** paths. Click the **OK** button.
 
 ![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-gulp-step-2.png)
 
-Now on the list of gulp tasks click a right mouse button on the *dev* task a from a contact menu select 'Run dev'.
+Now on the list of gulp tasks click a right mouse button on the **dev** task a from a contact menu select **'Run dev'**.
 
 ![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-gulp-step-3.png)
 
@@ -173,6 +173,6 @@ You have to see a console of running gulp task.
 
 ##Setup a gulp dev task for the Modules microservice.
 
-Repeat all steps presented for the Web Client microservice, but for the *gulpfile.js* placed in the Modules microservice.
+Repeat all steps presented for the Web Client microservice, but for the **gulpfile.js** placed in the Modules microservice.
 
 ![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-gulp-step-5.png)
