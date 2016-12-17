@@ -163,10 +163,16 @@ Then configure your *Node interpreter* and *Gulp package* paths. Click the *OK* 
 
 ![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-gulp-step-2.png)
 
+Now on the list of gulp tasks click a right mouse button on the *dev* task a from a contact menu select 'Run dev'.
+
 ![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-gulp-step-3.png)
+
+You have to see a console of running gulp task.
 
 ![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-gulp-step-4.png)
 
 ##Setup gulp dev task for Modules microservice.
+
+Repeat all steps presented for the Web Client microservice, but for the *gulpfile.js* placed in the Modules microservice.
 
 ![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-gulp-step-5.png)
