@@ -20,7 +20,7 @@ _Make sure that you have **GIT added to the path** in your operating system. If 
 At the first clone the project from GitHub. 
 If you are going to start development process, then the best option will be run from IDE environment.
 We recommend IntelliJ IDEA. 
-Section [starting a development](https://github.com/abixen/abixen-platform/wiki/Starting-a-development) aims at showing how to start the project in IntelliJ IDEA.
+Section [Getting started a development](https://github.com/abixen/abixen-platform/wiki/Getting-started-a-development) aims at showing how to start the project in IntelliJ IDEA.
 If you wish to just run the project, without a development, please follow the below steps. 
 
 There are two ways to build the project. The first one is with docker images, because Abixen Platform has been dockerized. However in order to build with docker images you must have installed and running docker's daemon.
