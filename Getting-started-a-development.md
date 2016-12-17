@@ -153,7 +153,7 @@ running a gulp task processing resources are putting into static directory.
 Don't modify a content of the static directory - it is overwritten every time, once the gulp task is performed.
 Refresh a browser after the gulp task is finished.
 
-##Setup gulp dev task for Web Client microservice.
+##Setup a gulp dev task for the Web Client microservice.
 
 Click a right mouse button on the *gulpfile.js* and select *Show Gulp Tasks* from a context menu.
 
@@ -171,7 +171,7 @@ You have to see a console of running gulp task.
 
 ![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-gulp-step-4.png)
 
-##Setup gulp dev task for Modules microservice.
+##Setup a gulp dev task for the Modules microservice.
 
 Repeat all steps presented for the Web Client microservice, but for the *gulpfile.js* placed in the Modules microservice.
 
