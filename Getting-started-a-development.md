@@ -149,8 +149,16 @@ There are three initial users:
 The are static resources in the Web Client and the Modules microservices.
 A developer have to modify files in the web directory. 
 Once some changes has been done,
-running the grunt task from the Maven Frontend Plugin, resources are processing and putting into static directory.
-Don't modify a content of the static directory - it is overwritten every time, once the grunt task is performed.
-Refresh a browser after the grunt task is finished.
+running a gulp task processing resources are putting into static directory.
+Don't modify a content of the static directory - it is overwritten every time, once the gulp task is performed.
+Refresh a browser after the gulp task is finished.
 
-To be continued.
+![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-gulp-step-1.png)
+
+![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-gulp-step-2.png)
+
+![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-gulp-step-3.png)
+
+![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-gulp-step-4.png)
+
+![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-gulp-step-5.png)
