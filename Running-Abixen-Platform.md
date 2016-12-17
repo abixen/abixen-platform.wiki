@@ -61,6 +61,6 @@ Refresh the Eureka's page and check if the ABIXEN-PLATFORM-WEB-CLIENT has been r
 If yes, in a browser go to the address http://localhost:8080 and sign in to the platform.
 There are three initial users:
 
-* username *admin* and password *password*
-* username *user* and password *password*
-* username *editor* and password *password*
+* username *joe.brown@abixen.com* and password *password* - this is admin type of role
+* username *leo.newman@abixen.com* and password *password* - this is user type of role
+* username *richard.smith@abixen.com* and password *password* - this is editor type of role
