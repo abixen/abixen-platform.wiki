@@ -1,0 +1,36 @@
+#Get it run on Docker
+
+##Requirements
+
+* Java 8
+* Maven 3.1.0+
+* Docker 1.12.1+
+* GIT added to the path
+* Internet connection to download maven, npm and bower dependencies 
+
+***
+_Make sure that your **Maven** is in version **3.1.0** or above. If not you may have problems with building particular microservices._
+***
+_Make sure that you have **GIT added to the path** in your operating system. If not you may have problems with downloading bower dependencies in Web Client and Modules microservices._
+***
+
+##Build the project
+At the first clone the project from GitHub.
+In a terminal go to the project directory and execute:
+
+```
+mvn install
+```
+Maven should download all required dependencies, both java libraries and using Maven Frontend Plugin will trigger the bower ones downloading process.
+
+Now, go to *docker* directory in the root of your clone. In a terminal execute:
+
+```
+docker-compose up -d
+``` 
+
+Once all containers are up, go to
+
+```
+http://platform.abixen.devd.io
+```
