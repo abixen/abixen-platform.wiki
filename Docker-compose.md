@@ -26,7 +26,7 @@ mvn install
 Maven should download all required dependencies, both java libraries and using Maven Frontend Plugin will trigger the bower ones downloading process.
 
 ##Run the project
-Now, go to **docker** directory in the root of your clone. In a terminal execute:
+Now, go to the **docker** directory in the root of your clone. In a terminal execute:
 
 ```
 docker-compose up -d
@@ -38,7 +38,7 @@ The containers you may validate i.e. using Docker Kitematic:
 ![Abixe Platform Docker Kitematic](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-docker-kitematic.png)
 
 ##Kill docker containers
-In **docker** directory in the root of your clone, execute in terminal:
+In the **docker** directory in the root of your clone, execute in terminal:
 
 ```
 docker-compose kill
