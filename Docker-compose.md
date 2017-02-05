@@ -33,6 +33,9 @@ docker-compose up -d
 ``` 
 
 Once all containers are up, go to http://platform.abixen.devd.io
+The containers you may validate i.e. using Docker Kitematic:
+
+![Abixe Platform Docker Kitematic](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-docker-kitematic.png)
 
 ##Kill docker containers
 In **docker** directory in the root of your clone, execute in terminal:
