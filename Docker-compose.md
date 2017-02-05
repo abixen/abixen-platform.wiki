@@ -26,7 +26,7 @@ mvn install
 Maven should download all required dependencies, both java libraries and using Maven Frontend Plugin will trigger the bower ones downloading process.
 
 ##Run the project
-Now, go to *docker* directory in the root of your clone. In a terminal execute:
+Now, go to **docker** directory in the root of your clone. In a terminal execute:
 
 ```
 docker-compose up -d
@@ -34,8 +34,8 @@ docker-compose up -d
 
 Once all containers are up, go to http://platform.abixen.devd.io
 
-##Kill the project
-In *docker* directory in the root of your clone, execute in terminal:
+##Kill docker container
+In **docker** directory in the root of your clone, execute in terminal:
 
 ```
 docker-compose kill
