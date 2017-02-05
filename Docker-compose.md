@@ -34,7 +34,7 @@ docker-compose up -d
 
 Once all containers are up, go to http://platform.abixen.devd.io
 
-##Kill docker container
+##Kill docker containers
 In **docker** directory in the root of your clone, execute in terminal:
 
 ```
