@@ -13,6 +13,8 @@ _Make sure that your **Maven** is in version **3.1.0** or above. If not you may 
 ***
 _Make sure that you have **GIT added to the path** in your operating system. If not you may have problems with downloading bower dependencies in Web Client and Modules microservices._
 ***
+_Make sure that your **docker is running**. A running docker is required to a correct build of images of particular microservices. _
+***
 
 ##Build the project
 At the first clone the project from GitHub.
@@ -29,8 +31,4 @@ Now, go to *docker* directory in the root of your clone. In a terminal execute:
 docker-compose up -d
 ``` 
 
-Once all containers are up, go to
-
-```
-http://platform.abixen.devd.io
-```
+Once all containers are up, go to http://platform.abixen.devd.io
