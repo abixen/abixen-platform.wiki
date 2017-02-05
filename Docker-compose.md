@@ -9,11 +9,11 @@
 * Internet connection to download maven, npm and bower dependencies 
 
 ***
-_Make sure that your **Maven** is in version **3.1.0** or above. If not you may have problems with building particular microservices._
+Make sure that your **Maven** is in version **3.1.0** or above. If not you may have problems with building particular microservices.
 ***
-_Make sure that you have **GIT added to the path** in your operating system. If not you may have problems with downloading bower dependencies in Web Client and Modules microservices._
+Make sure that you have **GIT added to the path** in your operating system. If not you may have problems with downloading bower dependencies in Web Client and Modules microservices.
 ***
-_Make sure that your **docker is running**. A running docker is required to a correct build of images of particular microservices. _
+Make sure that your **docker is running**. A running docker is required to a correct build of images of particular microservices.
 ***
 
 ##Build the project
@@ -25,6 +25,7 @@ mvn install
 ```
 Maven should download all required dependencies, both java libraries and using Maven Frontend Plugin will trigger the bower ones downloading process.
 
+##Run the project
 Now, go to *docker* directory in the root of your clone. In a terminal execute:
 
 ```
@@ -32,3 +33,10 @@ docker-compose up -d
 ``` 
 
 Once all containers are up, go to http://platform.abixen.devd.io
+
+##Kill the project
+In *docker* directory in the root of your clone, execute in terminal:
+
+```
+docker-compose kill
+``` 
