@@ -15,7 +15,7 @@ Inside project directory go to **docker/** and launch it:
 docker-compose up -d
 ``` 
 
-This will take a couple of minutes to start. Make sure that all of containers are up (except base which should remain in *Exit 0* state). You can check it with **docker-compose ps** command. The output should be similar to this one:
+This will take a couple of minutes to start and will pull docker images from Docker Hub [repository](https://hub.docker.com/r/abixen/). Make sure that all of containers are up (except *base* which should remain in *Exit 0* state). You can check it with **docker-compose ps** command. The output should be similar to this one:
 
 ```
 $ docker-compose ps
