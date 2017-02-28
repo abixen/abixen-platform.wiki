@@ -6,5 +6,6 @@
 ### [Running Abixen Platform on Docker](https://github.com/abixen/abixen-platform/wiki/Running-on-Docker)
 ### [Running Abixen Platform (standalone)](https://github.com/abixen/abixen-platform/wiki/Running-Abixen-Platform)
 ### [Logging](https://github.com/abixen/abixen-platform/wiki/Logging)
+### [Monitoring](https://github.com/abixen/abixen-platform/wiki/Monitoring)
 ### [Getting started a development](https://github.com/abixen/abixen-platform/wiki/Getting-started-a-development)
 ### [FAQ](https://github.com/abixen/abixen-platform/wiki/FAQ)
