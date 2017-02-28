@@ -44,7 +44,7 @@ docker_zipkin_1                                            java -Djava.security.
 ```
 
 ## Connect to web interface
-After all components are up you can connect to **web-client** interface using [http://localhost](http://localhost).
+Before you connect to **web-client** hidden behind **traefik** load balancer you need to append name **abixen-platform.example.com** to address **127.0.0.1** in **/etc/hosts** file. Then you can connect to web interface using [http://abixen-platform.example.com](http://abixen-platform.example.com). If you see *404 Not found* errors then you need to wait a little bit longer for component to start.
 
 
 # Cleaning up
