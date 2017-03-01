@@ -17,12 +17,15 @@ After all monitoring components are up you can open Grafana interface from [http
 
 ![Grafana menu selector](https://github.com/abixen/abixen-platform/blob/master/documentation-image/abixen-platform-grafana-1.png)
 
-You should be able to see metrics. 
+You should be able to see metrics similar to these below. 
 
 ![Grafana abixen metrics](https://github.com/abixen/abixen-platform/blob/master/documentation-image/abixen-platform-grafana-2.png)
 
+![Grafana abixen metrics](https://github.com/abixen/abixen-platform/blob/master/documentation-image/abixen-platform-grafana-4.png)
+
 There are currently the following available:
   * Heap memory statistics usage for particular component chosen from list
+  * Garbage collector statistics for particular component chosen from list
   * Non-Heap summary usage for all components
   * Heap summary usage (commited and used) for all components
 
