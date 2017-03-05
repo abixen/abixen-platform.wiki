@@ -1,4 +1,4 @@
-# Running Abixen Platform on Docker
+# Get it started
 
 All components can run as docker containers using **docker-compose** configuration that is included in the project.
 
