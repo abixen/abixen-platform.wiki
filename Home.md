@@ -3,7 +3,7 @@
 ### [Technology stack](https://github.com/abixen/abixen-platform/wiki/Technology-stack)
 ### [Architecture overview](https://github.com/abixen/abixen-platform/wiki/Architecture-overview)
 ### [Building Abixen Platform](https://github.com/abixen/abixen-platform/wiki/Building-Abixen-Platform)
-### [Running Abixen Platform on Docker](https://github.com/abixen/abixen-platform/wiki/Running-on-Docker)
+### [Running Abixen Platform on Docker](https://github.com/abixen/abixen-platform/wiki/Running-Abixen-Platform-on-Docker)
 ### [Running Abixen Platform (standalone)](https://github.com/abixen/abixen-platform/wiki/Running-Abixen-Platform)
 ### [Logging](https://github.com/abixen/abixen-platform/wiki/Logging)
 ### [Monitoring](https://github.com/abixen/abixen-platform/wiki/Monitoring)
