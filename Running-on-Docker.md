@@ -43,11 +43,16 @@ docker_zipkin-web_1                                        java -Djava.security.
 docker_zipkin_1                                            java -Djava.security.egd=f ...   Up       8888/tcp, 0.0.0.0:9411->9411/tcp         
 ```
 
+The containers you may validate also using Docker Kitematic:
+
+![Abixe Platform Docker Kitematic](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-docker-kitematic.png)
+
+
 ## Connect to web interface
-Before you connect to **web-client** hidden behind **traefik** load balancer you need to append name **abixen-platform.example.com** to address **127.0.0.1** in **/etc/hosts** file. Then you can connect to web interface using [http://abixen-platform.example.com](http://abixen-platform.example.com). If you see *404 Not found* errors then you need to wait a little bit longer for component to start.
+Once the all containers got running you can connect to web interface using [http://local.platform.abixen.com](http://local.platform.abixen.com). If you see *404 Not found* errors then you need to wait a little bit longer for component to start.
 
 
-# Cleaning up
+## Cleaning up
 You can destroy all of the resources (volumes, containers and networks) created by docker-compose with the following command:
 
 ```
