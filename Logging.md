@@ -1,5 +1,5 @@
 # Central logging using Docker Compose
-When using [[docker-compose|Running-on-Docker]] to launch Abixent Platform you can use ELK stack (Elasticsearch, Logstash and Kibana) to browse logs from all components.
+When using [[docker-compose|Running-Abixen-Platform-on-Docker]] to launch Abixent Platform you can use ELK stack (Elasticsearch, Logstash and Kibana) to browse logs from all components.
 
 ## Setting up 
 All components required to run ELK stack should be already running, as they are a part of docker-compose configuration. 
