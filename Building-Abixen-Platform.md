@@ -1,6 +1,6 @@
 # Get it started
 
-##Requirements
+## Requirements
 
 * Java 8
 * Redis 3.0+
@@ -16,7 +16,7 @@ _Make sure that your **Maven** is in version **3.1.0** or above. If not you may 
 _Make sure that you have **GIT added to the path** in your operating system. If not you may have problems with downloading bower dependencies in Web Client and Modules microservices._
 ***
 
-##Build the project
+## Build the project
 At the first clone the project from GitHub. 
 If you are going to start development process, then the best option will be run from IDE environment.
 We recommend IntelliJ IDEA. 
@@ -27,7 +27,7 @@ There are two ways to build the project. The first one is with docker images, be
 If you meet the above conditions, it's time to run your terminal and go to the section **Build the project with docker images**.
 The second one is building without docker. If you wish to build without docker, go to the section **Build the project without docker images**.
 
-###Build the project with docker images
+### Build the project with docker images
 In a terminal go to the project directory and execute:
 
 ```
@@ -35,7 +35,7 @@ mvn install
 ```
 Maven should download all required dependencies, both java libraries and using Maven Frontend Plugin will trigger the bower ones downloading process.
 
-###Build the project without docker images
+### Build the project without docker images
 In a terminal go to the project directory and execute:
 
 ```
