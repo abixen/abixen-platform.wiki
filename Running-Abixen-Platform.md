@@ -1,12 +1,12 @@
-#Run particular microservices
+# Run particular microservices
 
-##Run Eureka
+## Run Eureka
 
 ```
 java -jar abixen-platform-eureka/target/abixen-platform-eureka.jar
 ```
 In a browser go to address http://localhost:8761 and if you can see the Eureka's page, go to the next step. 
-##Run Configuration Server
+## Run Configuration Server
 
 ```
 java -jar abixen-platform-configuration/target/abixen-platform-configuration.jar
@@ -15,7 +15,7 @@ Refresh the Eureka's page and check if the ABIXEN-PLATFORM-CONFIGURATION has bee
 (the section Instances currently registered with Eureka)
 If yes, go to the next step.
 
-##Run Hystrix Dashboard
+## Run Hystrix Dashboard
 This microservice is not required and may be omitted, 
 taking into account the Hystrix Dashboard allows to monitor a network traffic between microservices.
 
@@ -24,7 +24,7 @@ java -Dspring.profiles.active=dev -jar abixen-platform-hystrix-dashboard/target/
 ``` 
 Refresh the Eureka's page and check if the ABIXEN-PLATFORM-HYSTRIX-DASHBOARD has been registered.
 If yes, go to the next step.
-##Run Gateway
+## Run Gateway
 
 Gateway requires Redis 3.0 or above installed and running. On the below URL address there is a sample how to install Redis on Mac OS X
 http://jasdeep.ca/2012/05/installing-redis-on-mac-os-x
@@ -37,7 +37,7 @@ java -Dspring.profiles.active=dev -jar abixen-platform-gateway/target/abixen-pla
 Refresh the Eureka's page and check if the ABIXEN-PLATFORM-GATEWAY has been registered.
 If yes, go to the next step.
 
-##Run Modules
+## Run Modules
 
 ```
 java -Dspring.profiles.active=dev -jar abixen-platform-modules/target/abixen-platform-modules.jar
@@ -45,14 +45,14 @@ java -Dspring.profiles.active=dev -jar abixen-platform-modules/target/abixen-pla
 Refresh the Eureka's page and check if the ABIXEN-PLATFORM-MODULES has been registered.
 If yes, go to the next step.
 
-##Run Core
+## Run Core
  
 ```
 java -Dspring.profiles.active=dev -jar abixen-platform-core/target/abixen-platform-core.jar 
 ```
 Refresh the Eureka's page and check if the ABIXEN-PLATFORM-CORE has been registered.
 If yes, go to the next step.
-##Run Web Client
+## Run Web Client
 
 ```
 java -Dspring.profiles.active=dev -jar abixen-platform-web-client/target/abixen-platform.war
