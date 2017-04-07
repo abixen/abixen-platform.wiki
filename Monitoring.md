@@ -21,9 +21,12 @@ You should be able to see metrics similar to these below.
 
 ![Grafana abixen metrics](https://github.com/abixen/abixen-platform/blob/master/documentation-image/abixen-platform-grafana-4.png)
 
+![Grafana abixen metrics](https://github.com/abixen/abixen-platform/blob/master/documentation-image/abixen-platform-grafana-5.png)
+
 There are currently the following available:
   * Heap memory statistics usage for particular component chosen from list
   * Garbage collector statistics for particular component chosen from list
   * Non-Heap summary usage for all components
   * Heap summary usage (commited and used) for all components
+  * Information on number of running instances
 
