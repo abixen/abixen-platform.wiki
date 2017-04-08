@@ -9,4 +9,5 @@
 ### [Monitoring](https://github.com/abixen/abixen-platform/wiki/Monitoring)
 ### [Getting started a development](https://github.com/abixen/abixen-platform/wiki/Getting-started-a-development)
 ### [Development of custom microservice](https://github.com/abixen/abixen-platform/wiki/Development-of-custom-microservice)
+### [User manual](https://github.com/abixen/abixen-platform/wiki/User-manual)
 ### [FAQ](https://github.com/abixen/abixen-platform/wiki/FAQ)
