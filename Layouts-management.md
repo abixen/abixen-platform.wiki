@@ -17,3 +17,15 @@ There are some required fields you must fill out:
 Now click the **Save** button. You will be able to see an icon upload form:
 
 ![Abixe Platform upload a layout's icon](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/abixen-platform-layout-add-upload-icon.png)
+
+## Edit a layout
+
+You are able to select single layout to edit. Click the checkbox in a row you are interested in. Then click **Edit** button. You will be able to see edit form:
+
+![Abixe Platform select a single layout](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/abixen-platform-layout-edit.png)
+
+## Define permissions for layout
+
+Having a one selected layout, click **Permissions** button. You will be able to see a set of permissions you can define to the selected layout.
+
+![Abixe Platform define permissions for layout](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/abixen-platform-layout-define-permissions.png)
