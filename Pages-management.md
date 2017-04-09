@@ -10,14 +10,12 @@ For now a creation of new page is possible only from the application site.
 
 ## Edit an existing page
 
-You are able to select single page to edit. Click the checkbox in a row you are interested in. Then click **Edit** button. You will be able to see edit form:
+You are able to select single page to edit. Click the checkbox in a row you are interested in. Then click **Edit** button. You will be able to see an edit form:
 
 ![Abixe Platform edit page](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/abixen-platform-page-add.png)
 
-During edit process in the Control Panel there is no possible to change page's layout.
+During an edit process in the Control Panel there is no possible to change page's layout.
 Once changes has been done, click the **Save** button.
-
-![Abixe Platform upload a layout's icon](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/abixen-platform-layout-add-upload-icon.png)
 
 ## Define permissions for page
 
