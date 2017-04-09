@@ -1,4 +1,4 @@
-## Display a list of all user
+## Display a list of all users
 
 In the control panel go to **Users** tab from the left sidebar. You will be able to see a list of users available in Abixen Platform.
 
