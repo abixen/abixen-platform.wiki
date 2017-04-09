@@ -4,6 +4,7 @@
 ### Application
 The application is a part of Abixen Platform where users can see and manage their own pages. It is some kind of Enterprise Content Management System.
 #### [Pages management](https://github.com/abixen/abixen-platform/wiki/Application-pages-management)
+#### [Modules management](https://github.com/abixen/abixen-platform/wiki/Application-modules-management)
 #### [User account details](https://github.com/abixen/abixen-platform/wiki/User-account-details)
 
 ### Control Panel
