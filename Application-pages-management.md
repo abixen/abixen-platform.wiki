@@ -11,6 +11,10 @@ You have to fill out title field. Description field is an optional. You have als
 ![Abixe Platform select an icon](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/application/abixen-platform-application-page-change-icon.png)
 
 # Add module instance to a page
-Once you created a new page, you can click **Edit Mode** button, then **Action** and from the menu select **Add module**. You will see a list of available module types (from external microservices). For now Abixen Platform has  Multi Visualisation module. Web Content module is under development.
+Once you created a new page, you can click **Edit Mode** button, then **Action** and from the menu select **Add module**.
 
 ![Abixe Platform add module](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/application/abixen-platform-application-page-add-module.png)
+
+You will see a list of available module types (from external microservices). For now Abixen Platform has  Multi Visualisation module. Web Content module is under development. Click **Add** button of module you want to add:
+
+![Abixe Platform newly created module](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/application/abixen-platform-application-page-newly-created-module-module.png)
