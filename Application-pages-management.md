@@ -10,7 +10,7 @@ You have to fill out title field. Description field is an optional. You have als
 
 ![Abixe Platform select an icon](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/application/abixen-platform-application-page-change-icon.png)
 
-# Add module instance to a page
+## Add module instance to a page
 Once you created a new page, you can click **Edit Mode** button, then **Action** and from the menu select **Add module**.
 
 ![Abixe Platform add module](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/application/abixen-platform-application-page-add-module.png)
