@@ -9,3 +9,7 @@ Each of pages must have selected layout. There are embedded layouts in Abixen Pl
 You have to fill out title field. Description field is an optional. You have also an opportunity to change an icon:
 
 ![Abixe Platform select an icon](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/application/abixen-platform-application-page-change-icon.png)
+
+Click **Save** button and have a fun for newly created page:
+
+![Abixe Platform added page](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/application/abixen-platform-application-page-added.png)
