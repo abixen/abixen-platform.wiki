@@ -18,6 +18,8 @@ The control panel is a part of Abixen Platform where only privileged users have 
 ## Functional microservices features
 ## Business Intelligence Service
 ### Application
+#### [Configuration](https://github.com/abixen/abixen-platform/wiki/Business Intelligence Service Configuration)
+#### [Charts](https://github.com/abixen/abixen-platform/wiki/Business Intelligence Charts)
 ### Control Panel
 
 ## Web Content Service
