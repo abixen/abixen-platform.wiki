@@ -12,3 +12,8 @@ Click **Add** button of module you want to add:
 You will see a not configured yet module:
 
 ![Abixe Platform newly created module](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/application/abixen-platform-application-page-newly-created-module-module.png)
+
+## Remove a module
+In order to remove a module, go to **Edit Mode** and click a **trash icon**:
+
+![Abixe Platform remove module](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/application/abixen-platform-application-page-module-remove.png)
