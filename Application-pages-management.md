@@ -14,7 +14,7 @@ Click **Save** button and have a fun for newly created page:
 
 ![Abixe Platform added page](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/application/abixen-platform-application-page-added.png)
 
-## Delete a new page
+## Delete a page
 
 Having permissions to removing pages, you can do it by a click of **Edit Mode**, then **Action** and **Delete Page**:
 
