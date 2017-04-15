@@ -32,13 +32,16 @@ In order to fill out the form you have to set:
 
 ![Abixe Platform Business Intelligence Reporting Charts Example 1](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/business-intelligence/application/abixen-platform-business-intelligence-application-configuration.png)
 
+Once you filled out the configuration form, click **Next** button. A preview of chart you have setup will be shown.
+There are two modes of the preview:
+* chart
+* table (depends on if your chart type (the first step of the configuration wizard) supports the table view)
 
-
-
-
-
+For chart mode your chart may looks like in the bellow screenshot:
 
 ![Abixe Platform Business Intelligence Reporting Charts Example 1](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/business-intelligence/application/abixen-platform-business-intelligence-application-preview-chart.png)
+
+Click small table icon in the top right corner in order to switch to the table view (and chart icon if you want to go back to the chart view). In the bellow screenshot you can see how the table preview may looks like:
 
 ![Abixe Platform Business Intelligence Reporting Charts Example 1](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/business-intelligence/application/abixen-platform-business-intelligence-application-preview-table.png)
 
