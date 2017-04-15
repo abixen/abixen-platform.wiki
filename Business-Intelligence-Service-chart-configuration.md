@@ -45,6 +45,10 @@ Click small table icon in the top right corner in order to switch to the table v
 
 ![Abixe Platform Business Intelligence Reporting Charts Example 1](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/business-intelligence/application/abixen-platform-business-intelligence-application-preview-table.png)
 
+In a case, when something is not like you have imagined, you are always able to go back by clicking **Back** button and do some changes in your configuration. In a case, when you are sure the configuration is fine and preview meets your expectations, you have to click **Save** button. You will see your first, configured and save chart:
+
 ![Abixe Platform Business Intelligence Reporting Charts Example 1](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/business-intelligence/application/abixen-platform-business-intelligence-application-chart-added-fullscreen.png)
+
+Click an icon **Toggle fullscreen** to display your chart in a normal size:
 
 ![Abixe Platform Business Intelligence Reporting Charts Example 1](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/business-intelligence/application/abixen-platform-business-intelligence-application-chart-added.png)
