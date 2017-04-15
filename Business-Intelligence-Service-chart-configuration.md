@@ -20,7 +20,15 @@ Select the only one and click **Next** button.
 
 ![Abixe Platform Business Intelligence Reporting Charts Example 1](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/business-intelligence/application/abixen-platform-business-intelligence-application-select-data-source.png)
 
+This stage is a part of the configuration process where you can set chart series and axes. Of course the form supports a validation: 
+
 ![Abixe Platform Business Intelligence Reporting Charts Example 1](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/business-intelligence/application/abixen-platform-business-intelligence-application-configuration-validation.png)
+
+In order to fill out the form you have to set:
+* **Domain axis label** - this is an OX axis title
+* **Values axis label** - this is an OY axis title
+* **Domain** - this is a column from selected data source which will be used as a domain (values on the OX axis)
+* **Series** - you must add at least one series. Use button **Add Series**, put a name in **Series name** field. Also select a column which will be used as values column for this series (values on the OY axis). Clicking **Refresh preview data** button you will pull a sample data of your series.
 
 ![Abixe Platform Business Intelligence Reporting Charts Example 1](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/business-intelligence/application/abixen-platform-business-intelligence-application-configuration.png)
 
