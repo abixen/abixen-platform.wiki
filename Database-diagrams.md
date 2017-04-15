@@ -13,4 +13,6 @@ Abixen Platform uses three main databases (omitting e.g. Redis, InfluxDB and oth
 
 ### Web Content Service
 
+Web Content Service is under development, the diagram will be extended.
+
 ![Abixe Platform Web Content Service ERD diagram](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-web-content-microservice-erd.png)
