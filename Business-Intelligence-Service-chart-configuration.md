@@ -12,6 +12,7 @@ You can switch the view to fullscreen by clicking an icon **Toggle fullscreen**.
 
 ![Abixe Platform Business Intelligence Reporting Charts Example 1](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/business-intelligence/application/abixen-platform-business-intelligence-application-select-module-type-fullscreen.png)
 
+## Data Source selection
 In this step you are able to select a data source from which the chart will be pulling data. There are two types of sources:
 * Database Data Source (DB)
 * File Data Source (FILE)
@@ -19,6 +20,8 @@ In this step you are able to select a data source from which the chart will be p
 Select the only one and click **Next** button.
 
 ![Abixe Platform Business Intelligence Reporting Charts Example 1](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/business-intelligence/application/abixen-platform-business-intelligence-application-select-data-source.png)
+
+## Series configuration
 
 This stage is a part of the configuration process where you can set chart series and axes. Of course the form supports a validation: 
 
@@ -32,6 +35,8 @@ In order to fill out the form you have to set:
 
 ![Abixe Platform Business Intelligence Reporting Charts Example 1](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/business-intelligence/application/abixen-platform-business-intelligence-application-configuration.png)
 
+## Chart preview
+
 Once you filled out the configuration form, click **Next** button. A preview of chart you have setup will be shown.
 There are two modes of the preview:
 * chart
@@ -44,6 +49,8 @@ For chart mode your chart may looks like in the bellow screenshot:
 Click small table icon in the top right corner in order to switch to the table view (and chart icon if you want to go back to the chart view). In the bellow screenshot you can see how the table preview may looks like:
 
 ![Abixe Platform Business Intelligence Reporting Charts Example 1](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/business-intelligence/application/abixen-platform-business-intelligence-application-preview-table.png)
+
+## Finish configuration process
 
 In a case, when something is not like you have imagined, you are always able to go back by clicking **Back** button and do some changes in your configuration. In a case, when you are sure the configuration is fine and preview meets your expectations, you have to click **Save** button. You will see your first, configured and save chart:
 
