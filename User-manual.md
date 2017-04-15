@@ -28,6 +28,7 @@ Business Intelligence Service is on of delivered functional modules. This module
 #### [Chart configuration](https://github.com/abixen/abixen-platform/wiki/Business-Intelligence-Service-chart-configuration)
 #### [Charts examples](https://github.com/abixen/abixen-platform/wiki/Business-Intelligence-charts)
 ### Control Panel
+#### [Configuration](https://github.com/abixen/abixen-platform/wiki/Business-Intelligence-Service-configuration)
 
 ## Web Content Service
 Web Content Service is still under a development process.
