@@ -8,9 +8,15 @@ You have to be able of fine **Configuration Mode** button on a bar of the module
 
 ![Abixe Platform Business Intelligence Reporting Charts Example 1](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/business-intelligence/application/abixen-platform-business-intelligence-application-select-module-type.png)
 
-You can switch the view to fullscreen by clicking an icon **Toggle fullscreen**:
+You can switch the view to fullscreen by clicking an icon **Toggle fullscreen**. Select a chart type you are interested in and click **Next** button:
 
 ![Abixe Platform Business Intelligence Reporting Charts Example 1](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/business-intelligence/application/abixen-platform-business-intelligence-application-select-module-type-fullscreen.png)
+
+In this step you are able to select a data source from which the chart will be pulling data. There are two types of sources:
+* Database Data Source (DB)
+* File Data Source (FILE)
+
+Select the only one and click **Next** button.
 
 ![Abixe Platform Business Intelligence Reporting Charts Example 1](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/business-intelligence/application/abixen-platform-business-intelligence-application-select-data-source.png)
 
