@@ -52,3 +52,5 @@ In a case, when something is not like you have imagined, you are always able to 
 Click an icon **Toggle fullscreen** to display your chart in a normal size:
 
 ![Abixe Platform Business Intelligence Reporting Charts Example 1](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/business-intelligence/application/abixen-platform-business-intelligence-application-chart-added.png)
+
+Abixen Platform allows to modify your saved configuration. Just click **Configuration mode** button and follow along with this tutorial.
