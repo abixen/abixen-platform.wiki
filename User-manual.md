@@ -25,8 +25,8 @@ Business Intelligence Service is on of delivered functional modules. This module
 * Set permissions for particular users' roles
   
 ### Application
-#### [Configuration](https://github.com/abixen/abixen-platform/wiki/Business-Intelligence-Service-configuration)
-#### [Charts](https://github.com/abixen/abixen-platform/wiki/Business-Intelligence-charts)
+#### [Chart configuration](https://github.com/abixen/abixen-platform/wiki/Business-Intelligence-Service-chart-configuration)
+#### [Charts examples](https://github.com/abixen/abixen-platform/wiki/Business-Intelligence-charts)
 ### Control Panel
 
 ## Web Content Service
