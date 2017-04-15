@@ -27,7 +27,7 @@ This stage is a part of the configuration process where you can set chart series
 In order to fill out the form you have to set:
 * **Domain axis label** - this is an OX axis title
 * **Values axis label** - this is an OY axis title
-* **Domain** - this is a column from selected data source which will be used as a domain (values on the OX axis)
+* **Domain** - this is a column from selected data source which will be used as a domain (values on the OX axis). There is also optional opportunity to set filters for the domain. You can select an operator and value. E.d. you can display on the OX axis only dates e.g. from 12/01/2016 to 12/31/2016 or numbers e.g. from 10 to 20 (depends on column type you have selected).
 * **Series** - you must add at least one series. Use button **Add Series**, put a name in **Series name** field. Also select a column which will be used as values column for this series (values on the OY axis). Clicking **Refresh preview data** button you will pull a sample data of your series.
 
 ![Abixe Platform Business Intelligence Reporting Charts Example 1](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/business-intelligence/application/abixen-platform-business-intelligence-application-configuration.png)
