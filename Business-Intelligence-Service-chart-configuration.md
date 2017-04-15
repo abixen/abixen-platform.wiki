@@ -40,7 +40,7 @@ In order to fill out the form you have to set:
 Once you filled out the configuration form, click **Next** button. A preview of chart you have setup will be shown.
 There are two modes of the preview:
 * chart
-* table (depends on if your chart type (the first step of the configuration wizard) supports the table view)
+* table (depends on whether your chart type (the first step of the configuration wizard) supports the table view)
 
 For chart mode your chart may looks like in the bellow screenshot:
 
