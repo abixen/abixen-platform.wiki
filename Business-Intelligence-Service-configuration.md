@@ -47,7 +47,7 @@ There is another feature. You are able to filter data exposed by the data source
 
 ![Abixe Platform Business Intelligence Reporting Charts Example 1](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/business-intelligence/control-panel/abixen-platform-business-intelligence-data-source-filter.png)
 
-If the database data source is all you wanted to create, go to [[Business Intelligence Service chart configuration]]) and start configuration of any chart.
+If the database data source is all you wanted to create, go to [[Business Intelligence Service chart configuration]] and start configuration of any chart.
 
 ![Abixe Platform Business Intelligence Reporting Charts Example 1](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/business-intelligence/control-panel/abixen-platform-business-intelligence-file-data-list.png)
 
