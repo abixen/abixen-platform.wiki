@@ -43,9 +43,11 @@ Once you have filled out the form, click **Get Sample Data** button, you will se
 
 ![Abixe Platform Business Intelligence Reporting Charts Example 1](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/business-intelligence/control-panel/abixen-platform-business-intelligence-data-source-add.png)
 
-There is another feature. You are able to filter data exposed by the data source. E.g. you have a one million of records and you have a need to limit to ten records. You can use a filter. The filter is a graphical query builder with some validation. You can add a condition, select a column, operator and put a value. You can combine conditions within groups and create an advanced filter:
+There is another feature. You are able to filter data exposed by the data source. E.g. you have a one million of records and you have a need to limit to ten records. You can use a filter. The filter is a graphical query builder with some validation. You can add a condition, select a column, operator and put a value. You can combine conditions within groups and create an advanced filter. Click **Get Sample Data** button in order to refresh the preview:
 
 ![Abixe Platform Business Intelligence Reporting Charts Example 1](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/business-intelligence/control-panel/abixen-platform-business-intelligence-data-source-filter.png)
+
+If the database data source is all you wanted to create, go to https://github.com/abixen/abixen-platform/wiki/Business-Intelligence-Service-chart-configuration and start configuration of any chart.
 
 ![Abixe Platform Business Intelligence Reporting Charts Example 1](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/business-intelligence/control-panel/abixen-platform-business-intelligence-file-data-list.png)
 
