@@ -25,7 +25,7 @@ We are going to integrate with more databases, as well as NoSQL databases.
 
 ![Abixe Platform Business Intelligence Reporting Charts Example 1](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/business-intelligence/control-panel/abixen-platform-business-intelligence-connection-add.png)
 
-## Database Data Source
+## Loading data from database
 
 Having a created database connection, you can begin to create a database data source. Go to **Database Data Sources** tab. You will see a list of existing data sources:
 
@@ -49,7 +49,13 @@ There is another feature. You are able to filter data exposed by the data source
 
 If the database data source is all you wanted to create, go to [[Business Intelligence Service chart configuration]] and start configuration of any chart.
 
+## Loading data from file
+
+Business Intelligence Service supports a loading of data from Excel and CSV. Go to **File Data** tab. You will see a list of loaded already files:
+
 ![Abixe Platform Business Intelligence Reporting Charts Example 1](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/business-intelligence/control-panel/abixen-platform-business-intelligence-file-data-list.png)
+
+In order to load a new file, click **New File Data** button. You have to see a form:
 
 ![Abixe Platform Business Intelligence Reporting Charts Example 1](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/business-intelligence/control-panel/abixen-platform-business-intelligence-file-data-add.png)
 
