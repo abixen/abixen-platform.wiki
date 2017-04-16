@@ -37,7 +37,9 @@ In order to create a new one, click **New Database Data Source** button. You hav
 * **Description** - an optional field - a short description of your data source. The description will be displaying on some lists of available datasources
 * **Database connection** - here you can select one of your connections to database you have created in the previous step. The data source will be pulling data from this database.
 * **Table/view from selected connection** - the application will automatically pull available tables and views within a database defined by the connection. Select the only one you want to use to expose data from your datasource.
-* **Table of columns**
+* **Table of columns** - in this place you are able to indicate which columns have to be exposed by the data source. This filter exists, because you can have a will to hide some information from the selected table or view. E.g. you don't want to show particular columns, but you have no time to rebuild your database schema, or you have to permissions to do it.
+
+Once you have filled out the form, click **Get Sample Data** button, you will see a table with a preview of data pulled from your database. In a case when the outcome is not satisfied for you, you can modify the form and retry the operation of pulling a sample data.
 
 ![Abixe Platform Business Intelligence Reporting Charts Example 1](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/business-intelligence/control-panel/abixen-platform-business-intelligence-data-source-add.png)
 
