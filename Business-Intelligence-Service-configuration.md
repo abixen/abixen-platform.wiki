@@ -25,9 +25,18 @@ We are going to integrate with more databases, as well as NoSQL databases.
 
 ![Abixe Platform Business Intelligence Reporting Charts Example 1](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/business-intelligence/control-panel/abixen-platform-business-intelligence-connection-add.png)
 
+## Database Data Source
+
+Having created a database connection, you can begin to create a database data source. Go to **Database Data Sources** tab. You will see a list of existing data sources:
+
 ![Abixe Platform Business Intelligence Reporting Charts Example 1](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/business-intelligence/control-panel/abixen-platform-business-intelligence-data-sources.png)
 
+In order to create a new one, click **New Database Data Source** button. You have to see a new form of data source creation:
+
 ![Abixe Platform Business Intelligence Reporting Charts Example 1](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/business-intelligence/control-panel/abixen-platform-business-intelligence-data-source-add.png)
+
+There are some fields, you have to fill out:
+
 
 ![Abixe Platform Business Intelligence Reporting Charts Example 1](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/business-intelligence/control-panel/abixen-platform-business-intelligence-data-source-filter.png)
 
