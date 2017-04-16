@@ -68,7 +68,15 @@ Click **Save** button and go to **File Data Sources** tab. You have to see a lis
 
 ![Abixe Platform Business Intelligence Reporting Charts Example 1](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/business-intelligence/control-panel/abixen-platform-business-intelligence-file-data-sources.png)
 
-Click **New File Data Source** in order to create a new one. You will see a form you have to fill out:
+Click **New File Data Source** in order to create a new one. You will see a form:
 
 ![Abixe Platform Business Intelligence Reporting Charts Example 1](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/business-intelligence/control-panel/abixen-platform-business-intelligence-file-data-source-add.png)
 
+There are some fields, you have to fill out:
+
+* **Name** - a name of your data source. The name will be displaying on some lists of available datasources
+* **Description** - an optional field - a short description of your data source. The description will be displaying on some lists of available datasources
+* **File Data** - the file you have uploaded in the previous step. Select the only one file.
+* **Table of columns** - in this place you are able to indicate which columns have to be exposed by the data source. This filter exists, because you can have a will to hide some information from the selected file. E.g. you don't want to show particular columns, but you have no time to rebuild your Excel or CSV file.
+
+If the file data source is all you wanted to create, go to [[Business Intelligence Service chart configuration]] and start configuration of any chart.
