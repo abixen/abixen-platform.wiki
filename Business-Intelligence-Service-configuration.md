@@ -55,10 +55,20 @@ Business Intelligence Service supports a loading of data from Excel and CSV. Go 
 
 ![Abixe Platform Business Intelligence Reporting Charts Example 1](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/business-intelligence/control-panel/abixen-platform-business-intelligence-file-data-list.png)
 
-In order to load a new file, click **New File Data** button. You have to see a form:
+In order to load a new file, click **New File Data** button. You have to see a form contained fields you have to fill out:
+
+* **Name** - a name of your file. The name will be displaying on some lists of available files
+* **Description** - an optional field - a short description of your file. The description will be displaying on some lists of available files
+
+Then click **Upload** button and chose a file from your computer. You will see a preview of data from the file:
 
 ![Abixe Platform Business Intelligence Reporting Charts Example 1](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/business-intelligence/control-panel/abixen-platform-business-intelligence-file-data-add.png)
 
+Click **Save** button and go to **File Data Sources** tab. You have to see a list of file data sources:
+
 ![Abixe Platform Business Intelligence Reporting Charts Example 1](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/business-intelligence/control-panel/abixen-platform-business-intelligence-file-data-sources.png)
 
+Click **New File Data Source** in order to create a new one. You will see a form you have to fill out:
+
 ![Abixe Platform Business Intelligence Reporting Charts Example 1](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/business-intelligence/control-panel/abixen-platform-business-intelligence-file-data-source-add.png)
+
