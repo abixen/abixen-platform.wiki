@@ -39,6 +39,12 @@ If yes, go to the next step.
 
 ## Run Modules
 
+For now Abixen platform has two functional modules:
+* Business Intelligence Service
+* Web Content Service (still under development)
+
+In order to run all modules use a bellow procedure for each of them replacing **Modules** name existing in the screenshots to the module name you are interested in. E.g. 
+
 ```
 java -Dspring.profiles.active=dev -jar abixen-platform-modules/target/abixen-platform-modules.jar
 ```
