@@ -14,6 +14,8 @@ The control panel is a part of Abixen Platform where only privileged users have 
 #### [Users management](https://github.com/abixen/abixen-platform/wiki/Users-management)
 #### [Layouts management](https://github.com/abixen/abixen-platform/wiki/Layouts-management)
 #### [Pages management](https://github.com/abixen/abixen-platform/wiki/Pages-management)
+#### [Types of modules management](https://github.com/abixen/abixen-platform/wiki/Types-of-modules-management)
+#### [Instances of modules management](https://github.com/abixen/abixen-platform/wiki/Instances-of-modules-management)
 
 ## Functional microservices features
 ## Business Intelligence Service
