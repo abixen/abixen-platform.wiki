@@ -91,6 +91,13 @@ Refresh the Eureka's page and check if the ABIXEN-PLATFORM-GATEWAY has been regi
 If yes, go to the next step.
 
 ### Run Modules
+
+For now Abixen platform has two functional modules:
+* Business Intelligence Service
+* Web Content Service (still under development)
+
+In order to run all modules use a bellow procedure for each of them replacing a keyword **Modules** existing in the screenshots to the module name you are interested in. E.g. replace **Modules** to **Business Intelligence Service** or replace **Modules** to **Web Content Service**. You can run all modules in the same time.
+
 In order to run Modules, click a right mouse button on the option selected in the below screenshot (**spring-boot:run**).
 From the context menu click option **Create 'abixen-platform-modules'**.
 
