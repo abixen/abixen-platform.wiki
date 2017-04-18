@@ -180,6 +180,8 @@ You have to see a console of running gulp task.
 
 ## Setup a gulp dev task for the Modules microservice.
 
+Similarly like in section [[https://github.com/abixen/abixen-platform/wiki/Getting-started-a-development#run-modules]] replace **Module** keyword to the module name you are interested in.
+
 Repeat all steps presented for the Web Client microservice, but for the **gulpfile.js** placed in the Modules microservice.
 
 ![Abixe Platform architecture](https://github.com/abixen/abixen-platform/raw/master/documentation-image/abixen-platform-microservices-idea-run-gulp-step-5.png)
