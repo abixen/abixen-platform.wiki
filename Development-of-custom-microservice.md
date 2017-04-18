@@ -1,1 +1,5 @@
-# Development of custom microservice
+## Development of custom microservice
+
+This page will be continuing.
+
+For now please use Business Intelligence Service or Web Content Service as a role model.
