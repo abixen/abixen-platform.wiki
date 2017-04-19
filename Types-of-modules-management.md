@@ -1,3 +1,8 @@
+## Short introduce
+
+A service in Abixen Platform is a separated microservice like Business Intelligence Service or Web Content Service. Each of them can keep many types of modules. E.g. Business Intelligence Service has one type called **Multi Visualisation**. Web Content Service also has one type called **Web Content**.
+However there are no contraindications to add more types of modules to particular service.
+
 ## Display a list of types of modules
 
 In the control panel go to **Types of Modules** tab from the left sidebar. You will be able to see a list of types of modules available in Abixen Platform.
