@@ -19,7 +19,7 @@ The control panel is a part of Abixen Platform where only privileged users have 
 
 ## Functional microservices features
 ## Business Intelligence Service
-Business Intelligence Service is on of delivered functional modules. This module allows to do reporting charts and tables. A business administrator can create the charts and feed it by following a bellow flow:
+Business Intelligence Service is one of delivered functional modules. This module allows to do reporting charts and tables. A business administrator can create the charts and feed it by following a bellow flow:
 * Create a database connection to one of supported databases (H2, MySQL, PostgreSQL, Oracle, MSSQL). Instead of database connection, there is an opportunity to use an excel file
 * Create a data source using above database connection or excel file.
 * Add new business intelligence instance on a page
