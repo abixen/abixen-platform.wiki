@@ -1,6 +1,6 @@
 ## Add new comments
 
-Each module has a commenting functionality. Click **Comment** placed in the module's top bar. You will be able to see comments. Click **Add new comment** link to add a new one:
+Each module has a commenting functionality. Click **Comment** icon placed in the module's top bar. You will be able to see comments. Click **Add new comment** link to add a new one:
 
 ![Abixen Platform comment add](https://github.com/abixen/abixen-platform/raw/master/documentation-image/user-manual/application/comments/abixen-platform-application-comment-add.png)
 
