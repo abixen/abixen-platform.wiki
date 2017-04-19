@@ -6,6 +6,7 @@ The application is a part of Abixen Platform where users can see and manage thei
 #### [Pages management](https://github.com/abixen/abixen-platform/wiki/Application-pages-management)
 #### [Modules management](https://github.com/abixen/abixen-platform/wiki/Application-modules-management)
 #### [User account details](https://github.com/abixen/abixen-platform/wiki/User-account-details)
+#### [Comments and voting](https://github.com/abixen/abixen-platform/wiki/Comments-and-voting)
 
 ### Control Panel
 The control panel is a part of Abixen Platform where only privileged users have access. This place allows to manage a lot of functionalities.
